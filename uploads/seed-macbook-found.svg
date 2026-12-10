@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  
+      <rect x="95" y="75" width="210" height="135" rx="12" fill="#475569" stroke="#38bdf8" stroke-width="5"/>
+      <rect x="110" y="90" width="180" height="105" rx="6" fill="#0f172a"/>
+      <polygon points="155,145 190,115 225,145" fill="#38bdf8" opacity="0.85"/>
+      <circle cx="255" cy="108" r="10" fill="#ef4444"/>
+      <rect x="70" y="214" width="260" height="16" rx="8" fill="#94a3b8"/>
+    
+  <text x="200" y="275" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="14" font-weight="600">Silver/Gray Laptop w/ Stickers</text>
+</svg>
